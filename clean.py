@@ -9,7 +9,7 @@ escloud_resources = {
     "instances": [
         {
             "instance_id": "es-test",
-            "eip_address": ""
+            "eip_address": "REDACTED-ID"
         }
     ]
 }
@@ -19,7 +19,7 @@ pg_resources = {
     "instances": [
         {
             "instance_id": "postgres-test",
-            "eip_address": "IP_ADDRESS1"
+            "eip_address": "REDACTED-ID"
         },
         {
             "instance_id": "postgres-yyyyyyyy",
