@@ -55,7 +55,7 @@ CLUSTER_CONFIGS = [
         
         # Service网络配置
         'services_config': {
-            'service_cidrsv4': ['10.3.0.0/17']
+            'service_cidrsv4': ['10.1.0.0/17']
         },
         
         # Kubernetes配置
