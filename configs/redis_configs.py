@@ -3,10 +3,10 @@
 instance_configs = [
     {
         "instance": {
-            "name": "demo-dev-redis",
+            "name": "demo-cn-prod-redis",
             "engine_version": "7.0",  # Redis版本
             "node_number": 2,  # 节点数量
-            "shard_capacity": 256,  # 分片容量，单位MB
+            "shard_capacity": '8g',  # 分片容量，单位MB
             "sharded_cluster": 0,  # 是否为分片集群
             "port": 6379,  # Redis端口
             "password": "REDACTED_PASSWORD",  # Redis密码
@@ -65,19 +65,19 @@ instance_configs = [
         },
         # EIP配置，不配置不创建，选择一个使用
         # 方式1: 字符串引用 (取消注释使用)
-        # "eip": "demo-dev-redis",  # 使用eip_config.py中配置的名称
+        # "eip": "demo-cn-es",  # 使用eip_config.py中配置的名称
         
         ## 方式2: 直接配置(取消注释使用)
-        # "eip": {
-        #     "name": "demo-dev-redis-eip",  # EIP名称
-        #     "description": "EIP for Production Redis instance",  # EIP描述
-        #     "billing_type": 3,  # 计费类型：3表示按量付费
-        #     "bandwidth": 10,  # 带宽大小，单位Mbps
-        #     "isp": "BGP",  # 线路类型：BGP
-        #     "project_name": "default",  # 项目名称
-        #     "period_unit": "Month",  # 购买时长单位
-        #     "period": 1  # 购买时长
-        # },
+        "eip": {
+            "name": "demo-cn-prod-redis",  # EIP名称
+            "description": "EIP for Production Redis instance",  # EIP描述
+            "billing_type": 3,  # 计费类型：3表示按量付费
+            "bandwidth": 10,  # 带宽大小，单位Mbps
+            "isp": "BGP",  # 线路类型：BGP
+            "project_name": "default",  # 项目名称
+            "period_unit": "Month",  # 购买时长单位
+            "period": 1  # 购买时长
+        },
         "whitelists": ["wan_server", "wan_office", "lan"]  # 使用白名单配置名称列表，对应whitelist_config.py中的配置
     }
 ]

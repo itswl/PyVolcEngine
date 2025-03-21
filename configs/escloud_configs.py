@@ -4,7 +4,7 @@
 instance_configs = [
     {
         "instance": {
-            "name": "demo-dev-es",
+            "name": "demo-cn-es",
             "version": "V7_10",
             "zone_id": "cn-shanghai-a,cn-shanghai-b",
             "instance_type": "es.standard",
