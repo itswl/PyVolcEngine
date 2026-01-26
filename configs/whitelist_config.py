@@ -15,7 +15,7 @@ whitelist_config = {
         },
         {
             "name": "wan_server",
-            "ip_list": ["IP_PLACEHOLDER_4", "IP_PLACEHOLDER_5", "IP_PLACEHOLDER_6"],
+            "ip_list": ["IP_PLACEHOLDER_1", "IP_PLACEHOLDER_2", "IP_PLACEHOLDER_3"],
             "description": "公网网络白名单",
             "type": "IPv4"
         }
